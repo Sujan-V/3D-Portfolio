@@ -37,7 +37,7 @@ export const Projects = () => {
 
       {/* TITLE */}
       <h2 className="text-center text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500 mb-16">
-        Projects
+        My Projects
       </h2>
 
       {/* GRID */}
@@ -63,7 +63,7 @@ export const Projects = () => {
               />
 
               {/* Overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent pointer-events-none" />
             </div>
 
             {/* CONTENT */}
@@ -91,16 +91,20 @@ export const Projects = () => {
 
               {/* LINK */}
               <a
-                href={project.link}
+                href={project.link || "#"}
                 target="_blank"
-                className="text-sm text-cyan-400 hover:underline"
+                rel="noopener noreferrer"
+                className={`text-sm ${project.link
+                    ? "text-cyan-400 hover:underline"
+                    : "text-gray-500 cursor-not-allowed"
+                  }`}
               >
-                View Project →
+                {project.link ? "View Project →" : "Coming Soon"}
               </a>
             </div>
 
             {/* GLOW EFFECT */}
-            <div className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition duration-500 bg-gradient-to-r from-purple-500/10 via-transparent to-cyan-500/10" />
+            <div className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition duration-500 bg-gradient-to-r from-purple-500/10 via-transparent to-cyan-500/10 pointer-events-none" />
 
           </motion.div>
         ))}

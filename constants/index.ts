@@ -348,7 +348,7 @@ export const PROJECTS = [
       "Interactive developer portfolio with 3D animations, smooth transitions, and modern UI built using Next.js and Three.js.",
     image: "/projects/portfolio.png",
     tech: ["Next.js", "Three.js", "Framer Motion", "Tailwind"],
-    link: "#",
+    link: "https://github.com/Sujan-V/3D-Portfolio",
   },
   {
     title: "Weather App",
